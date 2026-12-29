@@ -1,0 +1,85 @@
+[
+  {
+    "id": "the-charity",
+    "title": {
+      "en": "The Charity",
+      "ar": "The Charity"
+    },
+    "summary": {
+      "en": "Multi-tenant full-stack fundraising and donation platform connecting organizations, solo and shared campaigns, and donors with transparent progress tracking.",
+      "ar": "منصة متكاملة متعددة المستأجرين لجمع التبرعات، تربط المؤسسات والحملات الفردية والمشتركة والمتبرعين مع تتبع شفاف للتقدم."
+    },
+    "highlights": {
+      "en": [
+        "Role-based access (Super Admin, Organization Admin, Sub-Admin, Regular User) with custom policy and resource-based handlers",
+        "JWT and external OAuth authentication",
+        "Paymob payment gateway integration",
+        "Hangfire scheduled jobs for deadline reminders, auto-expiry, invite cleanup, and weekly digests",
+        "Event-driven milestone emails (25%, 50%, 75%, 100%)",
+        "Soft-delete audit trails",
+        "Angular 20 + CoreUI dashboard with charts and dark mode"
+      ],
+      "ar": [
+        "تحكم بالوصول حسب الأدوار (مدير عام، مدير مؤسسة، مدير مساعد، مستخدم عادي) مع معالجات مخصصة للسياسات والموارد",
+        "مصادقة عبر JWT وتسجيل دخول بحسابات خارجية (OAuth)",
+        "تكامل مع بوابة الدفع Paymob",
+        "مهام مجدولة عبر Hangfire لتذكيرات المواعيد النهائية والانتهاء التلقائي وتنظيف الدعوات والملخصات الأسبوعية",
+        "رسائل بريدية مدفوعة بالأحداث عند بلوغ نسب 25% و50% و75% و100%",
+        "سجلات تدقيق للحذف الناعم (Soft Delete)",
+        "لوحة تحكم Angular 20 مع CoreUI ورسوم بيانية ووضع داكن"
+      ]
+    },
+    "stack": [
+      "ASP.NET Core 8.0",
+      "Entity Framework Core 8.0",
+      "SQL Server / Azure SQL",
+      "Hangfire",
+      "Mapperly",
+      "Paymob",
+      "Angular 20",
+      "TypeScript",
+      "CoreUI",
+      "Chart.js",
+      "Cloudflare Pages",
+      "Azure App Service",
+      "GitHub Actions"
+    ],
+    "image": "assets/images/projects/the-charity-organizations.png",
+    "images": [
+      {
+        "src": "assets/images/projects/the-charity-organizations.png",
+        "alt": {
+          "en": "Organizations management screen in The Charity dashboard, with organization cards, logos, active status badges, and search",
+          "ar": "شاشة إدارة المؤسسات في لوحة تحكم The Charity، تعرض بطاقات المؤسسات وشعاراتها وشارات التفعيل وشريط البحث"
+        }
+      },
+      {
+        "src": "assets/images/projects/the-charity-login.png",
+        "alt": {
+          "en": "The Charity sign-in screen with email and Google login options beside a sign-up panel",
+          "ar": "شاشة تسجيل الدخول في The Charity مع خيارات البريد وتسجيل الدخول عبر Google إلى جانب لوحة إنشاء حساب"
+        }
+      },
+      {
+        "src": "assets/images/projects/the-charity-register.png",
+        "alt": {
+          "en": "Account registration form in The Charity",
+          "ar": "نموذج إنشاء حساب جديد في The Charity"
+        }
+      },
+      {
+        "src": "assets/images/projects/the-charity-forgot-password.png",
+        "alt": {
+          "en": "Password reset screen in The Charity",
+          "ar": "شاشة استعادة كلمة المرور في The Charity"
+        }
+      }
+    ],
+    "links": {
+      "demo": "https://core-ui-charity-angular.pages.dev/",
+      "backendRepo": "https://github.com/CSGoat0/TheCharity",
+      "frontendRepo": "https://github.com/CSGoat0/Core-UI-Charity-Angular",
+      "video": "https://www.youtube.com/watch?v=uBxT8-jn5i4"
+    }
+  }
+]

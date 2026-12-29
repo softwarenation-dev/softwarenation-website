@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software Nation (SWN) | Full-Stack Web &amp; Software Development</title>
+  <meta name="description" content="Software Nation (SWN) builds custom web applications and end-to-end full-stack software for modern businesses. Remote-first, from responsive interfaces to scalable APIs." data-i18n-content="meta.description">
+  <meta name="author" content="Software Nation (SWN)">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAF8E8">
+  <link rel="canonical" href="https://softwarenation.tech/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Software Nation (SWN)">
+  <meta property="og:url" content="https://softwarenation.tech/">
+  <meta property="og:title" content="Software Nation (SWN) | Full-Stack Web &amp; Software Solutions" data-i18n-content="meta.ogTitle">
+  <meta property="og:description" content="Custom web applications, REST APIs, background automation, and cloud delivery engineered for modern businesses. Remote-first. Source code included." data-i18n-content="meta.ogDescription">
+  <meta property="og:image" content="https://softwarenation.tech/assets/images/SWN%20Build%2C%20Scale%2C%20Innovate%20Banner.png">
+  <meta property="og:image:width" content="2170">
+  <meta property="og:image:height" content="725">
+  <meta property="og:image:alt" content="Software Nation: Build. Scale. Innovate.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Software Nation (SWN) | Full-Stack Web &amp; Software Solutions" data-i18n-content="meta.ogTitle">
+  <meta name="twitter:description" content="Custom web applications, REST APIs, background automation, and cloud delivery engineered for modern businesses. Remote-first. Source code included." data-i18n-content="meta.ogDescription">
+  <meta name="twitter:image" content="https://softwarenation.tech/assets/images/SWN%20Build%2C%20Scale%2C%20Innovate%20Banner.png">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" href="assets/images/swn-favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/swn-favicon.png">
+
+  <!-- Fonts: Plus Jakarta Sans (Latin) + IBM Plex Sans Arabic (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="assets/images/swn-mark.png">
+
+  <!-- Apply saved theme + language before first paint to avoid flashing -->
+  <script>
+    (function () {
+      var d = document.documentElement, theme = null, lang = null;
+      try {
+        theme = localStorage.getItem('swn-theme');
+        lang = localStorage.getItem('swn-lang');
+      } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', theme);
+      if (lang === 'ar') {
+        d.setAttribute('lang', 'ar');
+        d.setAttribute('dir', 'rtl');
+      } else {
+        d.setAttribute('lang', 'en');
+        d.setAttribute('dir', 'ltr');
+      }
+      d.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Software Nation",
+    "alternateName": "SWN",
+    "url": "https://softwarenation.tech/",
+    "logo": "https://softwarenation.tech/assets/images/swn-logo.png",
+    "email": "contact@softwarenation.tech",
+    "description": "Software Nation (SWN) builds custom web applications and end-to-end full-stack software for modern businesses.",
+    "sameAs": [
+      "https://www.linkedin.com/company/sw-nation/"
+    ],
+    "knowsAbout": [
+      "Web application development",
+      "Full-stack software engineering",
+      "ASP.NET Core",
+      "Angular",
+      "REST API design",
+      "Cloud deployment"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Software Nation: back to top" data-i18n-aria="a11y.brandHome">
+        <span class="brand__badge">
+          <img src="assets/images/swn-mark.png" alt="" width="1098" height="248">
+        </span>
+        <span class="brand__text">Software Nation</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-aria="a11y.primaryNav">
+        <ul class="primary-nav__list" role="list">
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#stack" data-i18n="nav.stack">Stack</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#process" data-i18n="nav.process">Process</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language to Arabic" data-i18n-aria="a11y.langToggle">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span class="lang-toggle__text" data-i18n="langToggle.text">العربية</span>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" data-i18n-aria="a11y.themeToDark">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu" data-i18n-aria="a11y.menuOpen">
+          <svg class="icon icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Remote-first software studio</p>
+          <h1 class="hero__title reveal" id="hero-title" data-i18n-html="hero.title">Full-stack web and software solutions <span class="hl">engineered for modern businesses</span>.</h1>
+          <p class="hero__lead reveal" data-i18n="hero.lead">Software Nation (SWN) builds custom web applications and end-to-end full-stack software for modern businesses. From responsive front-end interfaces to scalable APIs and reliable databases, we turn product ideas and manual workflows into fast, maintainable web software.</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary" href="#contact">
+              <span data-i18n="hero.ctaPrimary">Start a Project</span>
+              <svg class="icon icon--directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="#projects">
+              <span data-i18n="hero.ctaSecondary">View Projects</span>
+            </a>
+          </div>
+          <ul class="hero__trust reveal" role="list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="hero.trust1">Remote-first team</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="hero.trust2">Privately held, 2-10 specialists</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="hero.trust3">Source code &amp; deployment handover</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" role="img" aria-label="Architecture overview: presentation, business logic, and data access layers connected to an automated delivery pipeline" data-i18n-aria="a11y.heroVisual">
+          <div class="code-card" aria-hidden="true">
+            <div class="code-card__bar">
+              <span class="code-card__dots"><i></i><i></i><i></i></span>
+              <span class="code-card__file" dir="ltr">softwarenation / delivery-pipeline</span>
+            </div>
+            <div class="code-card__body">
+              <p class="code-card__caption" data-i18n="hero.visual.caption">3-tier architecture</p>
+              <ol class="layers" role="list">
+                <li class="layer">
+                  <span class="layer__num">01</span>
+                  <span class="layer__text">
+                    <strong data-i18n="hero.visual.presentation">Presentation</strong>
+                    <span>Angular 20, TypeScript, SCSS</span>
+                  </span>
+                  <span class="layer__tag" data-i18n="hero.visual.ui">UI</span>
+                </li>
+                <li class="layer">
+                  <span class="layer__num">02</span>
+                  <span class="layer__text">
+                    <strong data-i18n="hero.visual.business">Business logic</strong>
+                    <span>ASP.NET Core 8, REST API, JWT</span>
+                  </span>
+                  <span class="layer__tag">API</span>
+                </li>
+                <li class="layer">
+                  <span class="layer__num">03</span>
+                  <span class="layer__text">
+                    <strong data-i18n="hero.visual.data">Data access</strong>
+                    <span>EF Core 8, SQL Server, MongoDB</span>
+                  </span>
+                  <span class="layer__tag">DB</span>
+                </li>
+              </ol>
+              <div class="terminal" dir="ltr">
+                <p class="terminal__line"><span class="terminal__prompt">$</span> dotnet test <span class="terminal__ok">✓ passed</span></p>
+                <p class="terminal__line"><span class="terminal__prompt">$</span> ng build <span class="terminal__ok">✓ built</span></p>
+                <p class="terminal__line"><span class="terminal__prompt">$</span> gh workflow run deploy <span class="terminal__ok">✓ deployed</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual__floats" aria-hidden="true">
+            <span class="float-card">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 9.5 4.1-1.3 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span data-i18n="hero.float1">Role-based access</span>
+            </span>
+            <span class="float-card">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg>
+              <span data-i18n="hero.float2">Event-driven jobs</span>
+            </span>
+            <span class="float-card">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+              <span data-i18n="hero.float3">Automated CI/CD</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SERVICES ============================== -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="services.eyebrow">Services</p>
+          <h2 id="services-title" data-i18n="services.title">Engineering that moves your business forward</h2>
+          <p class="section-head__lead" data-i18n="services.lead">From the first screen to the production pipeline, we design and build the software your operations depend on.</p>
+        </header>
+
+        <ul class="services-grid" role="list">
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><path d="M7 6.5h.01M10 6.5h.01"/></svg>
+            </span>
+            <h3 data-i18n="services.s1.title">Custom Web Applications &amp; Client Portals</h3>
+            <p data-i18n="services.s1.desc">Tailored web apps, dashboards, and secure client portals built around how your business actually works, not squeezed into a template.</p>
+            <ul class="tag-list" role="list">
+              <li data-i18n="services.s1.tag1">Dashboards</li>
+              <li data-i18n="services.s1.tag2">Client portals</li>
+              <li data-i18n="services.s1.tag3">Role-based access</li>
+            </ul>
+          </li>
+
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg>
+            </span>
+            <h3 data-i18n="services.s2.title">Full-Stack Product Engineering</h3>
+            <p data-i18n="services.s2.desc">End-to-end delivery: responsive front ends, REST APIs, data modeling, authentication, and deployment pipelines built as one coherent product.</p>
+            <ul class="tag-list" role="list">
+              <li data-i18n="services.s2.tag1">Front end</li>
+              <li>REST APIs</li>
+              <li data-i18n="services.s2.tag3">Databases</li>
+            </ul>
+          </li>
+
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+            </span>
+            <h3 data-i18n="services.s3.title">API Design &amp; Third-Party Integrations</h3>
+            <p data-i18n="services.s3.desc">Well-documented REST APIs and integrations with payment gateways, OAuth providers, email services, and the tools your team already relies on.</p>
+            <ul class="tag-list" role="list">
+              <li>OpenAPI / Swagger</li>
+              <li>OAuth</li>
+              <li data-i18n="services.s3.tag3">Payments</li>
+            </ul>
+          </li>
+
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg>
+            </span>
+            <h3 data-i18n="services.s4.title">Background Automation &amp; Payment Workflows</h3>
+            <p data-i18n="services.s4.desc">Scheduled jobs, event-driven notifications, and payment flows that remove manual work and keep records consistent across systems.</p>
+            <ul class="tag-list" role="list">
+              <li data-i18n="services.s4.tag1">Hangfire jobs</li>
+              <li data-i18n="services.s4.tag2">Email notifications</li>
+              <li>Paymob</li>
+            </ul>
+          </li>
+
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3.5 18a9 9 0 1 1 17 0"/><path d="m12 14 4-4"/><circle cx="12" cy="14" r="1.4" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <h3 data-i18n="services.s5.title">Performance Upgrades &amp; Refactoring</h3>
+            <p data-i18n="services.s5.desc">Modernize legacy code, speed up slow pages and queries, and restructure data access so your software is easier to maintain and extend.</p>
+            <ul class="tag-list" role="list">
+              <li data-i18n="services.s5.tag1">Code audits</li>
+              <li data-i18n="services.s5.tag2">Refactoring</li>
+              <li data-i18n="services.s5.tag3">Query tuning</li>
+            </ul>
+          </li>
+
+          <li class="service-card reveal">
+            <span class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.6 5.6 3.8 3.8M14.6 14.6l3.8 3.8M18.4 5.6l-3.8 3.8M9.4 14.6l-3.8 3.8"/></svg>
+            </span>
+            <h3 data-i18n="services.s6.title">Ongoing Technical Support</h3>
+            <p data-i18n="services.s6.desc">Maintenance, bug triage, dependency updates, and incremental improvements after launch, so your product keeps getting better.</p>
+            <ul class="tag-list" role="list">
+              <li data-i18n="services.s6.tag1">Bug triage</li>
+              <li data-i18n="services.s6.tag2">CMS maintenance</li>
+              <li data-i18n="services.s6.tag3">CI/CD upkeep</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== STACK ============================== -->
+    <section class="section section--tint" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="stack.eyebrow">Tech Stack</p>
+          <h2 id="stack-title" data-i18n="stack.title">A modern stack, disciplined engineering standards</h2>
+          <p class="section-head__lead" data-i18n="stack.lead">We favor reliable, well-supported tools and apply the same architecture discipline to every project: clear layers, documented APIs, secure defaults, and automated delivery.</p>
+        </header>
+
+        <div class="stack-list">
+          <article class="stack-group reveal">
+            <div class="stack-group__head">
+              <span class="stack-group__num" aria-hidden="true">01</span>
+              <h3 data-i18n="stack.g1.label">Back-End &amp; APIs</h3>
+              <p data-i18n="stack.g1.desc">Layered services, clean data access, documented endpoints, and event-driven handlers.</p>
+            </div>
+            <ul class="chip-list" role="list" dir="ltr">
+              <li class="chip">ASP.NET Core 8.0</li>
+              <li class="chip">C#</li>
+              <li class="chip">Entity Framework Core</li>
+              <li class="chip">Node.js</li>
+              <li class="chip">Express.js</li>
+              <li class="chip">Python</li>
+              <li class="chip">RESTful APIs</li>
+              <li class="chip">3-Tier Architecture</li>
+              <li class="chip">Repository Pattern</li>
+              <li class="chip">Event-Driven Handlers</li>
+              <li class="chip">Swagger / OpenAPI</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <div class="stack-group__head">
+              <span class="stack-group__num" aria-hidden="true">02</span>
+              <h3 data-i18n="stack.g2.label">Front-End &amp; UI</h3>
+              <p data-i18n="stack.g2.desc">Responsive single-page applications and dashboards built for real operational workflows.</p>
+            </div>
+            <ul class="chip-list" role="list" dir="ltr">
+              <li class="chip">Angular 20 (Standalone)</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">RxJS</li>
+              <li class="chip">SCSS</li>
+              <li class="chip">Chart.js / ng2-charts</li>
+              <li class="chip">Responsive SPAs</li>
+              <li class="chip">CoreUI</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <div class="stack-group__head">
+              <span class="stack-group__num" aria-hidden="true">03</span>
+              <h3 data-i18n="stack.g3.label">Databases</h3>
+              <p data-i18n="stack.g3.desc">Relational and document stores modeled for integrity, auditability, and reporting.</p>
+            </div>
+            <ul class="chip-list" role="list" dir="ltr">
+              <li class="chip">SQL Server / Azure SQL</li>
+              <li class="chip">MongoDB (Mongoose)</li>
+              <li class="chip">Relational Modeling</li>
+              <li class="chip">Soft-Delete Audit Trails</li>
+              <li class="chip">Migrations</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <div class="stack-group__head">
+              <span class="stack-group__num" aria-hidden="true">04</span>
+              <h3 data-i18n="stack.g4.label">Auth, Security &amp; Automation</h3>
+              <p data-i18n="stack.g4.desc">Identity, authorization, payment, and background processing hardened for production.</p>
+            </div>
+            <ul class="chip-list" role="list" dir="ltr">
+              <li class="chip">ASP.NET Core Identity</li>
+              <li class="chip">JWT</li>
+              <li class="chip">Google &amp; Facebook OAuth</li>
+              <li class="chip">Policy &amp; Resource-Based Authorization</li>
+              <li class="chip">CSRF / XSS Hardening</li>
+              <li class="chip">Access Control</li>
+              <li class="chip">Hangfire</li>
+              <li class="chip">SMTP Notifications</li>
+              <li class="chip">Paymob</li>
+            </ul>
+          </article>
+
+          <article class="stack-group reveal">
+            <div class="stack-group__head">
+              <span class="stack-group__num" aria-hidden="true">05</span>
+              <h3 data-i18n="stack.g5.label">Cloud &amp; Delivery</h3>
+              <p data-i18n="stack.g5.desc">Automated pipelines and managed hosting that keep releases predictable and safe.</p>
+            </div>
+            <ul class="chip-list" role="list" dir="ltr">
+              <li class="chip">Azure App Service</li>
+              <li class="chip">Azure SQL</li>
+              <li class="chip">Cloudflare Pages</li>
+              <li class="chip">GitHub Actions CI/CD</li>
+              <li class="chip">Open-Source CMS Maintenance</li>
+              <li class="chip">Bug Triage</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Projects</p>
+          <h2 id="projects-title" data-i18n="projects.title">Selected work, built end to end</h2>
+          <p class="section-head__lead" data-i18n="projects.lead">A closer look at products we have engineered, with live demos, source code, and walkthroughs where available.</p>
+        </header>
+
+        <div class="projects" id="projects-list" aria-busy="true"></div>
+        <noscript>
+          <p class="projects__noscript">JavaScript is required to load the project catalog. You can still reach us at <a href="mailto:contact@softwarenation.tech">contact@softwarenation.tech</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ============================== PROCESS ============================== -->
+    <section class="section section--tint" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">Process</p>
+          <h2 id="process-title" data-i18n="process.title">From idea to launch in three clear steps</h2>
+          <p class="section-head__lead" data-i18n="process.lead">A transparent, milestone-driven process designed for remote collaboration.</p>
+        </header>
+
+        <ol class="process" role="list">
+          <li class="process-step reveal">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">01</span>
+              <span class="process-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="process.s1.title">Scope &amp; Architecture</h3>
+            <p data-i18n="process.s1.desc">We map your workflow, define the data model, and agree on architecture, milestones, and a fixed scope before any code is written.</p>
+            <ul class="check-list" role="list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s1.d1">Requirements &amp; scope</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s1.d2">Architecture blueprint</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s1.d3">Milestone plan</span></li>
+            </ul>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">02</span>
+              <span class="process-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="process.s2.title">Iterative Full-Stack Build</h3>
+            <p data-i18n="process.s2.desc">Short development cycles with review builds you can click through. Features ship in vertical slices: interface, API, and database together.</p>
+            <ul class="check-list" role="list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s2.d1">Clickable review builds</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s2.d2">Regular progress demos</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s2.d3">Code reviews &amp; tests</span></li>
+            </ul>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-step__top">
+              <span class="process-step__num" aria-hidden="true">03</span>
+              <span class="process-step__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5 21 3Z"/></svg>
+              </span>
+            </div>
+            <h3 data-i18n="process.s3.title">Launch &amp; Support</h3>
+            <p data-i18n="process.s3.desc">We deploy to your cloud, hand over source code and documentation, and keep improving the product after launch.</p>
+            <ul class="check-list" role="list">
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s3.d1">Deployment pipeline</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s3.d2">Source code &amp; docs</span></li>
+              <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span data-i18n="process.s3.d3">Post-launch support</span></li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <header class="section-head faq-layout__head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+          <h2 id="faq-title" data-i18n="faq.title">Questions, answered</h2>
+          <p class="section-head__lead" data-i18n="faq.lead">What to expect before starting a project with us.</p>
+        </header>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q1">How is pricing determined?</span>
+              <span class="faq-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p data-i18n="faq.a1">Every project is quoted after a short discovery conversation. Pricing is scoped to the features, integrations, and timeline your product needs, with milestones agreed up front, not off-the-shelf packages.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q2">How do you collaborate remotely?</span>
+              <span class="faq-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p data-i18n="faq.a2">We work fully remote and async-first: short written updates, shared task boards, a Git repository you can access, and regular review calls. You always know what is being built and what comes next.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q3">Will I own the source code after launch?</span>
+              <span class="faq-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p data-i18n="faq.a3">Yes. Source code, database migrations, configuration templates, and deployment documentation are handed over at launch. We can deploy to your own Azure or Cloudflare account so everything stays under your ownership.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="faq.q4">Can you work on an existing codebase?</span>
+              <span class="faq-item__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span>
+            </summary>
+            <div class="faq-item__answer">
+              <p data-i18n="faq.a4">Yes. We begin with a focused audit of architecture, security, and performance, then propose a prioritized plan covering fixes, refactoring, and new features, all without disrupting your live product.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section section--tint" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-info reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 id="contact-title" data-i18n="contact.title">Tell us what you're building</h2>
+          <p class="contact-info__lead" data-i18n="contact.lead">Share a few details about your project. The form opens a pre-filled email draft addressed to contact@softwarenation.tech. Nothing leaves your browser until you press send.</p>
+
+          <div class="contact-card">
+            <p class="contact-card__label" data-i18n="contact.emailLabel">Email</p>
+            <div class="contact-card__row">
+              <a class="contact-card__email" href="mailto:contact@softwarenation.tech">contact@softwarenation.tech</a>
+              <button class="btn btn--secondary btn--sm copy-btn" id="copy-email" type="button" data-email="contact@softwarenation.tech" aria-label="Copy email address contact@softwarenation.tech" data-i18n-aria="contact.copyAria">
+                <svg class="icon icon--copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+                <svg class="icon icon--copied" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                <span id="copy-email-text" data-i18n="contact.copy">Copy email</span>
+              </button>
+            </div>
+            <p class="visually-hidden" id="copy-status" role="status" aria-live="polite"></p>
+
+            <div class="contact-card__actions">
+              <a class="btn btn--primary btn--sm" href="mailto:contact@softwarenation.tech?subject=Project%20inquiry">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+                <span data-i18n="contact.emailCta">Email us directly</span>
+              </a>
+              <a class="btn btn--secondary btn--sm" href="https://www.linkedin.com/company/sw-nation/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--brand" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98ZM3 9h4v12H3V9Zm6.5 0h3.83v1.64h.05c.53-.95 1.84-1.95 3.78-1.95 4.04 0 4.79 2.5 4.79 5.76V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.19 1.45-2.19 2.96V21h-4V9Z"/></svg>
+                <span data-i18n="contact.linkedin">Connect on LinkedIn</span>
+                <span class="visually-hidden" data-i18n="a11y.newTab"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+
+          <ul class="contact-points" role="list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="contact.point1">Remote-first collaboration with async updates and scheduled review calls.</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="contact.point2">A clear scope, milestones, and estimate before any commitment.</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-i18n="contact.point3">Source code, deployment docs, and full ownership handed over at launch.</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form reveal" id="inquiry-form" novalidate>
+          <div class="field">
+            <label for="name" data-i18n="form.name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="name-error" placeholder="Your full name" data-i18n-placeholder="form.namePh">
+            <p class="field__error" id="name-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email" data-i18n="form.email">Email</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" placeholder="you@company.com" data-i18n-placeholder="form.emailPh" dir="ltr">
+            <p class="field__error" id="email-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="scope" data-i18n="form.scope">Project Scope</label>
+            <div class="select-wrap">
+              <select id="scope" name="scope" required aria-required="true" aria-describedby="scope-error">
+                <option value="" selected disabled data-i18n="form.scopePh">Choose a project scope</option>
+                <option value="web-app" data-i18n="form.scope1">New web application</option>
+                <option value="portal" data-i18n="form.scope2">Client portal or dashboard</option>
+                <option value="api" data-i18n="form.scope3">API or third-party integration</option>
+                <option value="automation" data-i18n="form.scope4">Automation or payment workflow</option>
+                <option value="refactor" data-i18n="form.scope5">Performance upgrade or refactoring</option>
+                <option value="support" data-i18n="form.scope6">Ongoing technical support</option>
+                <option value="other" data-i18n="form.scopeOther">Something else</option>
+              </select>
+              <svg class="select-wrap__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+            <p class="field__error" id="scope-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="message" data-i18n="form.message">Message</label>
+            <textarea id="message" name="message" rows="5" required aria-required="true" aria-describedby="message-error" placeholder="Briefly describe your project, goals, and timeline." data-i18n-placeholder="form.messagePh"></textarea>
+            <p class="field__error" id="message-error" role="alert" hidden></p>
+          </div>
+
+          <button class="btn btn--primary inquiry-form__submit" type="submit" id="submit-btn">
+            <svg class="icon icon--directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5 21 3Z"/></svg>
+            <span id="submit-text" data-i18n="form.submit">Open Email Draft</span>
+          </button>
+          <p class="inquiry-form__note" data-i18n="form.note">This form runs entirely in your browser. No account or server is involved.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="Software Nation: back to top" data-i18n-aria="a11y.brandHome">
+          <span class="brand__badge">
+            <img src="assets/images/swn-mark.png" alt="" width="1098" height="248" loading="lazy">
+          </span>
+          <span class="brand__text">Software Nation</span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">Full-stack web and software solutions engineered for modern businesses.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation" data-i18n-aria="a11y.footerNav">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="footer__meta">
+        <p class="footer__copy" data-i18n="footer.rights">© 2026 Software Nation (SWN). All rights reserved.</p>
+        <div class="footer__links">
+          <a href="mailto:contact@softwarenation.tech">contact@softwarenation.tech</a>
+          <a href="https://www.linkedin.com/company/sw-nation/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden" data-i18n="a11y.newTab"> (opens in a new tab)</span></a>
+          <a class="footer__top" href="#top">
+            <span data-i18n="footer.backTop">Back to top</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-screen viewer for project screenshots -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__bar">
+      <p class="lightbox__heading">
+        <span class="lightbox__title" id="lightbox-title"></span>
+        <span class="lightbox__count" id="lightbox-count"></span>
+      </p>
+      <button type="button" class="lightbox__btn lightbox__close" id="lightbox-close" aria-label="Close image viewer" data-i18n-aria="projects.closeImage">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <figure class="lightbox__figure">
+      <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image" data-i18n-aria="projects.prevImage">
+        <svg class="icon icon--directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14 6-6 6 6 6"/></svg>
+      </button>
+      <img class="lightbox__image" id="lightbox-image" alt="" decoding="async">
+      <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next image" data-i18n-aria="projects.nextImage">
+        <svg class="icon icon--directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m10 6 6 6-6 6"/></svg>
+      </button>
+    </figure>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

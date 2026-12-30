@@ -138,7 +138,7 @@
       <div class="container hero__grid">
         <div class="hero__content">
           <p class="eyebrow reveal" data-i18n="hero.eyebrow">Remote-first software studio</p>
-          <h1 class="hero__title reveal" id="hero-title" data-i18n-html="hero.title">Full-stack web and software solutions <span class="hl">engineered for modern businesses</span>.</h1>
+          <h1 class="hero__title reveal" id="hero-title" data-i18n-html="hero.title">Full-stack web and software solutions <span class="hl"><span class="hl__text">engineered for modern businesses</span></span>.</h1>
           <p class="hero__lead reveal" data-i18n="hero.lead">Software Nation (SWN) builds custom web applications and end-to-end full-stack software for modern businesses. From responsive front-end interfaces to scalable APIs and reliable databases, we turn product ideas and manual workflows into fast, maintainable web software.</p>
           <div class="hero__actions reveal">
             <a class="btn btn--primary" href="#contact">
@@ -194,7 +194,7 @@
                   <span class="layer__num">03</span>
                   <span class="layer__text">
                     <strong data-i18n="hero.visual.data">Data access</strong>
-                    <span>EF Core 8, SQL Server, MongoDB</span>
+                    <span>EF Core 8, SQL Server, PostgreSQL, MongoDB</span>
                   </span>
                   <span class="layer__tag">DB</span>
                 </li>
@@ -368,11 +368,14 @@
             <div class="stack-group__head">
               <span class="stack-group__num" aria-hidden="true">03</span>
               <h3 data-i18n="stack.g3.label">Databases</h3>
-              <p data-i18n="stack.g3.desc">Relational and document stores modeled for integrity, auditability, and reporting.</p>
+              <p data-i18n="stack.g3.desc">Relational, document, geospatial, and vector stores modeled for integrity, auditability, and reporting.</p>
             </div>
             <ul class="chip-list" role="list" dir="ltr">
               <li class="chip">SQL Server / Azure SQL</li>
+              <li class="chip">PostgreSQL</li>
               <li class="chip">MongoDB (Mongoose)</li>
+              <li class="chip">PostGIS (Geospatial)</li>
+              <li class="chip">pgvector (Vector Search)</li>
               <li class="chip">Relational Modeling</li>
               <li class="chip">Soft-Delete Audit Trails</li>
               <li class="chip">Migrations</li>

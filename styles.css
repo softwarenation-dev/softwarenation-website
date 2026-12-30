@@ -710,12 +710,19 @@ html[data-theme="dark"] .icon--sun {
 }
 
 .hl {
-  padding-inline: 0.14em;
+  padding-inline: 0;
   border-radius: 0.2em;
   background-color: var(--swn-yellow-300);
   color: #1A261C;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
+}
+
+/* Keep the highlighted glyphs above every highlight band. Without this, the
+   background of the next line fragment paints over descenders (the tail of
+   the "g" in "engineered") when the heading has tight line-height. */
+.hl__text {
+  position: relative;
 }
 
 html[data-theme="dark"] .hl {
@@ -2397,10 +2404,6 @@ html[lang="ar"] :is(h1, h2, h3, h4) {
 
 html[lang="ar"] .hero__title {
   line-height: 1.5;
-}
-
-html[lang="ar"] .hero__title .hl {
-  padding-inline: 0.08em;
 }
 
 html[lang="ar"] .project-card__title {
